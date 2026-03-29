@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/18HPIa6skC2vu29APcHrk82aT9vHoe9ir
 """
 
-import streamlist as st
+import streamlit as st
 import random
 
 st.title('Test Streamlist')
